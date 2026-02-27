@@ -1,0 +1,49 @@
+export enum OrderStatus {
+  PENDING = 'PENDING',
+  CONFIRMED = 'CONFIRMED',
+  PROCESSING = 'PROCESSING',
+  SHIPPED = 'SHIPPED',
+  DELIVERED = 'DELIVERED',
+  CANCELLED = 'CANCELLED',
+  REFUNDED = 'REFUNDED',
+}
+
+export enum PaymentStatus {
+  PENDING = 'PENDING',
+  COMPLETED = 'COMPLETED',
+  FAILED = 'FAILED',
+  REFUNDED = 'REFUNDED',
+}
+
+export enum UserRole {
+  CUSTOMER = 'CUSTOMER',
+  ADMIN = 'ADMIN',
+}
+
+export enum NotificationType {
+  WELCOME = 'WELCOME',
+  ORDER_CONFIRMATION = 'ORDER_CONFIRMATION',
+  PAYMENT_RECEIPT = 'PAYMENT_RECEIPT',
+  SHIPPING_UPDATE = 'SHIPPING_UPDATE',
+  LOW_STOCK_ALERT = 'LOW_STOCK_ALERT',
+  PAYMENT_FAILED = 'PAYMENT_FAILED',
+}
+
+export enum ChannelType {
+  EMAIL = 'EMAIL',
+  SMS = 'SMS',
+  PUSH = 'PUSH',
+}
+
+export enum NotificationStatus {
+  PENDING = 'PENDING',
+  SENT = 'SENT',
+  FAILED = 'FAILED',
+}
+
+export enum StockTransactionType {
+  RESERVE = 'RESERVE',
+  RELEASE = 'RELEASE',
+  SALE = 'SALE',
+  RESTOCK = 'RESTOCK',
+}
